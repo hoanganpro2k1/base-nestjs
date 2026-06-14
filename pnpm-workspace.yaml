@@ -1,0 +1,11 @@
+ignoredBuiltDependencies:
+  - '@prisma/engines'
+  - unrs-resolver
+
+onlyBuiltDependencies:
+  - '@nestjs/core'
+  - '@scarf/scarf'
+  - bcrypt
+  - esbuild
+  - prisma
+  - sharp
